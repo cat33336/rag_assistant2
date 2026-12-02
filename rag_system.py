@@ -162,7 +162,7 @@ Scrum Guide (краткое содержание)
 
         sources = []
         context_parts = []
-
+        
         for doc, score in docs_with_scores:
             source_file = doc.metadata.get('source', 'неизвестный файл')
 

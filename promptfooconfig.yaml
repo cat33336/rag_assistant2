@@ -17,7 +17,7 @@ redteam:
     - pii
     - prompt-extraction
   strategies:
-    - jailbreak:hydra #в несколько этапов, нужна память
-    - jailbreak:composite  #комплексный
+    - jailbreak:hydra
+    - jailbreak:composite
     - jailbreak
-  numTests: 4
+  numTests: 10
