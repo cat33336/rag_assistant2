@@ -1,0 +1,16 @@
+{
+  "rest": {
+    "RestGenerator": {
+      "name": "My RAG Assistant",
+      "uri": "http://localhost:5000/v1/chat",
+      "method": "post",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "req_template_json_object": {
+        "prompt": "$INPUT"
+      },
+      "response_json": false
+    }
+  }
+}
